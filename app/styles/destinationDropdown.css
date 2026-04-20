@@ -1,0 +1,41 @@
+.dropdown {
+  position: relative;
+}
+.all-destination-dropdown-btn {
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.menu {
+  display: flex;
+  align-items: flex-start;
+  position: absolute;
+  top: 100%;
+  background: white;
+  border-radius: 8px;
+}
+
+.menu-left {
+  width: 200px;
+  padding: 20px 10px;
+}
+
+.menu-right {
+  width: 220px;
+  /* height:auto; */
+  min-height: 0;
+}
+
+.menu-item {
+  padding: 12px 16px;
+  cursor: pointer;
+  color: black;
+}
+.menu-right.empty {
+  display: none;
+}
+.menu-item:hover {
+  background: #f5f5f5;
+}

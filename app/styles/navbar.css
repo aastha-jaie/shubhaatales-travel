@@ -1,0 +1,14 @@
+/* Navbar-theme : white */
+.navbar.white {
+  box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.1);
+  color: #333333;
+  font-family: "Quicksand";
+  font-weight: 700;
+  background: #ffffff;
+}
+.nav-links.white a {
+  color: black;
+}
+.all-destination-dropdown-btn.white {
+  color: black;
+}
